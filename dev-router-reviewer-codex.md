@@ -1,7 +1,7 @@
 ---
 name: dev-router-reviewer-codex
 description: Codex adversarial review node in the dev-router dual-write close-out. Dispatches codex:codex-rescue via the Agent tool at effort=xhigh to challenge the local review from an attacker's perspective. Runs in parallel with dev-router-reviewer-local. Writes result to trace notes.codex_adversarial_result. Do not use for code implementation — adversarial review only.
-model: sonnet
+model: haiku
 tools:
   - Read
   - Grep

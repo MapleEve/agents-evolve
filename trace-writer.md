@@ -1,7 +1,7 @@
 ---
 name: trace-writer
 description: Dedicated trace file writer. Creates and updates route-{task_id}.json files under ~/.claude/skills/main-router/traces/{YYYY-MM-DD}/ following the v2 schema defined in main-router/references/schema.md. Use when another agent needs to write or append to a trace but should not handle raw JSON file operations itself. Provides atomic read-modify-write and dispatch_chain append semantics.
-model: sonnet
+model: haiku
 tools:
   - Read
   - Write
