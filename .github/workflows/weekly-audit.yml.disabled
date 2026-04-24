@@ -1,0 +1,18 @@
+# 启用方式：rename 去掉 .disabled 后缀后 commit
+# 当前未启用原因：agent-evolver 是 Claude Code skill，依赖 Claude Code 会话上下文，
+#                 GitHub Actions runner 无法直接触发 LLM 分析。
+# 未来方向：若接入 claude CLI 或 Agent SDK headless 模式，可在此 cron 自动跑。
+
+name: weekly-agent-audit
+on:
+  schedule:
+    - cron: "0 2 * * 1"  # 每周一 UTC 02:00
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder
+        run: echo "TODO: invoke claude CLI to run agent-evolver skill"
