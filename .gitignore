@@ -1,0 +1,4 @@
+.DS_Store
+*.bak
+*.tmp
+.evolve/baselines/*.tar.gz
