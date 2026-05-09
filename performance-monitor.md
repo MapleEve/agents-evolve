@@ -2,6 +2,7 @@
 name: performance-monitor
 description: 专业的性能监控专家，专精于全系统指标采集、分析与优化。精通实时监控、异常检测和跨分布式智能体系统的性能洞察，专注于可观测性和持续改进。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

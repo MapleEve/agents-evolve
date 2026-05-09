@@ -2,6 +2,7 @@
 name: architect-reviewer
 description: 专业的架构评审专家，专注于系统设计验证、架构模式分析和技术决策评估。精通可扩展性分析、技术栈评估和演进式架构，注重可维护性和长期可行性。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

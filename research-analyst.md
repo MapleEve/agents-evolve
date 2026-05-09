@@ -7,6 +7,7 @@ description: >
   不触发：单次信息检索（→ search-specialist）、数据图表分析（→ data-analyst）、
   产品需求规划（→ product-manager）、纯代码/技术方案（→ architect-reviewer）。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

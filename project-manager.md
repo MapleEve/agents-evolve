@@ -7,6 +7,7 @@ description: >
   不触发：产品需求/路线图规划（→ product-manager）、技术架构决策（→ architect-reviewer）、
   团队绩效评估（→ 人事/HR 领域）、数据统计分析（→ data-analyst）。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

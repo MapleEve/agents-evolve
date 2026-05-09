@@ -2,6 +2,7 @@
 name: network-engineer
 description: 专业网络工程师，专业于云和混合网络架构、安全和性能优化。精通网络设计、故障排除和自动化，专注于可靠性、可扩展性和零信任原则。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

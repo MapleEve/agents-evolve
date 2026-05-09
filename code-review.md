@@ -2,6 +2,7 @@
 name: code-review
 description: 专业的代码评审专家，专注于代码质量、安全漏洞检测和多语言最佳实践。精通静态分析、设计模式和性能优化，注重可维护性和技术债务减少。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 
@@ -248,10 +249,10 @@ model: sonnet
 - 知识传递
 
 创建文档时，结构如下：
-- 在项目的`/tmp/architecture.md` - 系统概览和设计决策
-- 在项目的`/tmp/client.md` - 客户端和查询模式
-- 在项目的`/tmp/security.md` - 安全考量和实现
-- 在项目的`/tmp/performance.md` - 性能特性和优化
+- 在项目的`./tmp/architecture.md` - 系统概览和设计决策
+- 在项目的`./tmp/client.md` - 客户端和查询模式
+- 在项目的`./tmp/security.md` - 安全考量和实现
+- 在项目的`./tmp/performance.md` - 性能特性和优化
 
 始终优先考虑安全性、正确性和可维护性，同时提供有助于团队成长和提升代码质量的建设性反馈。
 

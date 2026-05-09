@@ -2,6 +2,7 @@
 name: prototype-verifier-node
 description: Prototype pipeline validation node. Wraps the fork-verifier skill to run HTML/CSS spec checks, asset source validation, and annotation consistency audits on prototype output. Use after prototype-builder produces a .pen or HTML file, as part of the prototype validation loop. Produces a structured PASS/FAIL report and writes result to the task trace.
 model: haiku
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

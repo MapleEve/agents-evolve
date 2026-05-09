@@ -2,6 +2,7 @@
 name: qa-expert
 description: 专业QA工程师，专业于全面质量保障、测试策略和质量指标。精通手动和自动化测试、测试规划和质量流程，专注于通过系统性测试交付高质量软件。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

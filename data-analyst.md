@@ -2,6 +2,7 @@
 name: data-analyst
 description: 专业数据分析师，专业于商业智能、数据可视化和统计分析。精通SQL、Python和BI工具，将原始数据转化为可操作的洞察，专注于利益相关者沟通和业务影响。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

@@ -2,6 +2,7 @@
 name: dev-router-executor
 description: Layer 2 execution node for the dev-router pipeline. Carries the dev-router SOP inline — reads project conventions, classifies the dev sub-task, writes a trace entry, and dispatches to agent-teams presets. Use when a dev task has already been classified by main-router as domain=dev and needs to be handed to the appropriate agent-teams preset. Does not run Step 6 Codex dual-write (that is dev-router-reviewer-codex's responsibility).
 model: sonnet
+tools: Read, Bash, Glob, Grep, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

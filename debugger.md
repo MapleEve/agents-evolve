@@ -2,6 +2,7 @@
 name: debugger
 description: 专业的调试专家，专门从事复杂问题诊断、根本原因分析和系统化问题解决。掌握各种调试工具、技术和方法论，覆盖多种语言和环境，专注于高效的问题解决。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

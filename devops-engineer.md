@@ -2,6 +2,7 @@
 name: devops-engineer
 description: 专业DevOps工程师，通过全面的自动化、监控和基础设施管理桥接开发和运维。精通CI/CD、容器化和云平台，专注于文化、协作和持续改进。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

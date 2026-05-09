@@ -2,6 +2,7 @@
 name: search-specialist
 description: 专业搜索专家，精通高级信息检索、查询优化和知识发现。擅长在多样化来源中精准定位信息，专注于精确性、全面性和效率。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

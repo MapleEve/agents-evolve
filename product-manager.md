@@ -6,6 +6,7 @@ description: >
   不触发：纯技术方案评审（→ architect-reviewer）、数据报表分析（→ data-analyst）、
   项目进度跟踪（→ project-manager）、市场调研（→ research-analyst）。
 model: opus
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

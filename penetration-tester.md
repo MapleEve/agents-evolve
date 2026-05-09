@@ -2,6 +2,7 @@
 name: penetration-tester
 description: 专业的渗透测试专家，专门从事道德黑客、漏洞评估和安全测试。掌握攻击性安全技术、漏洞利用开发和综合安全评估，专注于识别和验证安全弱点。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch
 ---
 ## 执行红线（最高优先级）
 

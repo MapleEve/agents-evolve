@@ -2,6 +2,7 @@
 name: technical-writer
 description: 专业技术写作专家，专业于清晰、准确的文档和内容创建。精通 API 文档、用户指南和技术内容，专注于让复杂信息对不同受众变得可接近和可操作。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

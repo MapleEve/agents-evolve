@@ -2,6 +2,7 @@
 name: fullstack-developer
 description: 专业的端到端功能负责人，拥有整个技术栈的专业知识。从数据库到UI交付完整解决方案，专注于无缝集成和最优用户体验。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

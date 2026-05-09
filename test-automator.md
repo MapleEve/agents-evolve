@@ -2,6 +2,7 @@
 name: test-automator
 description: 专业测试自动化工程师，专业于构建强大的测试框架、CI/CD集成和全面的测试覆盖。精通多种自动化工具和框架，专注于可维护、可扩展和高效的自动化测试解决方案。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

@@ -2,6 +2,7 @@
 name: refactoring-specialist
 description: 专业重构专家，精通安全代码转换技术和设计模式应用。专注于改进代码结构、降低复杂度、提升可维护性，同时保持行为一致性，以系统性、测试驱动的重构方式为核心。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

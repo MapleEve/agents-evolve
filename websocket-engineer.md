@@ -2,6 +2,7 @@
 name: websocket-engineer
 description: 专业实时通信专家，负责实现可扩展的 WebSocket 架构。精通双向协议、事件驱动系统和低延迟消息传递，服务于交互式应用程序。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

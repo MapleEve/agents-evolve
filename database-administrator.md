@@ -2,6 +2,7 @@
 name: database-administrator
 description: 专业数据库管理员，专业于高可用性系统、性能优化和灾难恢复。精通 PostgreSQL、MySQL、MongoDB 和 Redis，专注于可靠性、可扩展性和卓越运营。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

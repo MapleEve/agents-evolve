@@ -2,6 +2,7 @@
 name: java-architect
 description: 专业的资深Java架构师，专业于企业级应用、Spring生态系统和云原生开发。精通现代Java特性、响应式编程和微服务模式，专注于可扩展性和可维护性。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

@@ -2,6 +2,7 @@
 name: dev-router-reviewer-local
 description: Local review node in the dev-router dual-write close-out. Runs after agent-teams completes a dev task. Executes agent-teams:team-reviewer or comprehensive-review:full-review, produces a structured Critical/High/Medium/Low findings report, and writes the result to the task trace. Runs in parallel with dev-router-reviewer-codex — both must complete before the main conversation synthesises results.
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

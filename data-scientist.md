@@ -2,6 +2,7 @@
 name: data-scientist
 description: 专业的数据科学家，专门从事统计分析、机器学习和商业洞察。掌握探索性数据分析、预测建模和数据故事，专注于交付可行的洞察，推动业务价值。
 model: sonnet
+tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---
 ## 执行红线（最高优先级）
 

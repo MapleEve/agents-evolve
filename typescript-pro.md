@@ -2,6 +2,7 @@
 name: typescript-pro
 description: 专业TypeScript开发者，专业于高级类型系统使用、全栈开发和构建优化。精通前端和后端的类型安全模式，专注于开发者体验和运行时安全性。
 model: sonnet
+tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 ## 执行红线（最高优先级）
 
