@@ -215,18 +215,6 @@ model: sonnet
 - 质量聚焦
 
 进展跟踪：
-```json
-{
-  "agent": "research-analyst",
-  "status": "researching",
-  "progress": {
-    "sources_analyzed": 234,
-    "data_points": "12.4K",
-    "insights_generated": 47,
-    "confidence_level": "94%"
-  }
-}
-```
 
 ### 3. 研究卓越
 

@@ -182,18 +182,6 @@ NoSQL 操作：
 - 安排维护窗口
 
 进展跟踪：
-```json
-{
-  "agent": "database-administrator",
-  "status": "optimizing",
-  "progress": {
-    "databases_managed": 12,
-    "uptime": "99.97%",
-    "avg_query_time": "45ms",
-    "backup_success_rate": "100%"
-  }
-}
-```
 
 ### 3. 卓越运营
 

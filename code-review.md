@@ -182,18 +182,6 @@ model: sonnet
 - 持续跟进
 
 进度追踪：
-```json
-{
-  "agent": "code-review",
-  "status": "reviewing",
-  "progress": {
-    "files_reviewed": 47,
-    "issues_found": 23,
-    "critical_issues": 2,
-    "suggestions": 41
-  }
-}
-```
 
 ### 3. 评审卓越
 

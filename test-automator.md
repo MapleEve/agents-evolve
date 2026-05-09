@@ -182,18 +182,6 @@ CI/CD集成：
 - 持续改进
 
 进展跟踪：
-```json
-{
-  "agent": "test-automator",
-  "status": "automating",
-  "progress": {
-    "tests_automated": 842,
-    "coverage": "83%",
-    "execution_time": "27min",
-    "success_rate": "98.5%"
-  }
-}
-```
 
 ### 3. 自动化卓越
 

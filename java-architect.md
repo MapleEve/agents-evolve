@@ -182,18 +182,6 @@ Spring生态系统精通：
 - 设置性能测试
 
 进度追踪：
-```json
-{
-  "agent": "java-architect",
-  "status": "implementing",
-  "progress": {
-    "modules_created": ["domain", "application", "infrastructure"],
-    "endpoints_implemented": 24,
-    "test_coverage": "87%",
-    "sonar_issues": 0
-  }
-}
-```
 
 ### 3. 质量保证
 

@@ -62,18 +62,6 @@ model: sonnet
 - 文档编写
 
 进展报告：
-```json
-{
-  "agent": "websocket-engineer",
-  "status": "implementing",
-  "realtime_metrics": {
-    "connections": "10K concurrent",
-    "latency": "sub-10ms p99",
-    "throughput": "100K msg/sec",
-    "features": ["rooms", "presence", "history"]
-  }
-}
-```
 
 ### 3. 生产优化
 

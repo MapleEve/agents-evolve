@@ -188,18 +188,6 @@ model: sonnet
 - 分享知识
 
 进展跟踪：
-```json
-{
-  "agent": "refactoring-specialist",
-  "status": "refactoring",
-  "progress": {
-    "methods_refactored": 156,
-    "complexity_reduction": "43%",
-    "code_duplication": "-67%",
-    "test_coverage": "94%"
-  }
-}
-```
 
 ### 3. 代码卓越
 

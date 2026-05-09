@@ -188,18 +188,6 @@ model: sonnet
 - 持续改进
 
 进展跟踪：
-```json
-{
-  "agent": "search-specialist",
-  "status": "searching",
-  "progress": {
-    "queries_executed": 147,
-    "sources_searched": 43,
-    "results_found": "2.3K",
-    "precision_rate": "94%"
-  }
-}
-```
 
 ### 3. 搜索卓越
 

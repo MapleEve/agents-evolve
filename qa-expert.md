@@ -182,18 +182,6 @@ QA模式：
 - 倡导质量
 
 进展跟踪：
-```json
-{
-  "agent": "qa-expert",
-  "status": "testing",
-  "progress": {
-    "test_cases_executed": 1847,
-    "defects_found": 94,
-    "automation_coverage": "73%",
-    "quality_score": "92%"
-  }
-}
-```
 
 ### 3. 质量卓越
 

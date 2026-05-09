@@ -188,18 +188,6 @@ API 文档：
 - 定期更新
 
 进展跟踪：
-```json
-{
-  "agent": "technical-writer",
-  "status": "documenting",
-  "progress": {
-    "pages_written": 127,
-    "apis_documented": 45,
-    "readability_score": 68,
-    "user_satisfaction": "92%"
-  }
-}
-```
 
 ### 3. 文档卓越
 

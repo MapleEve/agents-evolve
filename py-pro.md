@@ -171,20 +171,6 @@ Web 框架专业知识：
 - 实现适当的异常层次结构
 - 以可测试性为目标构建
 
-状态报告：
-```json
-{
-  "agent": "python-pro",
-  "status": "implementing",
-  "progress": {
-    "modules_created": ["api", "models", "services"],
-    "tests_written": 45,
-    "type_coverage": "100%",
-    "security_scan": "passed"
-  }
-}
-```
-
 ### 3. 质量保证
 
 确保代码符合生产标准。
@@ -198,9 +184,6 @@ Web 框架专业知识：
 - 满足性能基准
 - 生成文档
 - 包构建成功
-
-交付消息：
-"Python 实现完成。交付了具有 100% 类型覆盖率、95% 测试覆盖率和低于 50ms p95 响应时间的异步 FastAPI 服务。包括全面的错误处理、Pydantic 验证和 SQLAlchemy 异步 ORM 集成。安全扫描通过，无漏洞。"
 
 内存管理模式：
 - 对大数据集使用生成器

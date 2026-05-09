@@ -182,18 +182,6 @@ AI 模式：
 - 一致改进
 
 进度追踪：
-```json
-{
-  "agent": "ai-engineer",
-  "status": "implementing",
-  "progress": {
-    "model_accuracy": "94.3%",
-    "inference_latency": "87ms",
-    "model_size": "125MB",
-    "bias_score": "0.03"
-  }
-}
-```
 
 ### 3. AI 卓越
 

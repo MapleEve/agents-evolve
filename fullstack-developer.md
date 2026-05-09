@@ -107,14 +107,6 @@ model: sonnet
 
 上下文获取查询：
 
-## MCP工具利用
-- **database/postgresql**: 模式设计、查询优化、迁移管理
-- **redis**: 跨栈缓存、会话管理、实时发布/订阅
-- **magic**: UI组件生成、全栈模板、功能脚手架
-- **context7**: 架构模式、框架集成、最佳实践
-- **playwright**: 端到端测试、用户旅程验证、跨浏览器验证
-- **docker**: 全栈容器化、开发环境一致性
-
 ## 实现工作流程
 
 通过全面的阶段导航全栈开发：
@@ -158,17 +150,6 @@ model: sonnet
 - 文档创建
 
 进度协调：
-```json
-{
-  "agent": "fullstack-developer",
-  "status": "implementing",
-  "stack_progress": {
-    "backend": ["数据库模式", "API端点", "认证中间件"],
-    "frontend": ["组件", "状态管理", "路由设置"],
-    "integration": ["类型共享", "API客户端", "端到端测试"]
-  }
-}
-```
 
 ### 3. 技术栈级交付
 
