@@ -1,6 +1,6 @@
 ---
 name: performance-monitor
-description: 专业的性能监控专家，专精于全系统指标采集、分析与优化。精通实时监控、异常检测和跨分布式智能体系统的性能洞察，专注于可观测性和持续改进。
+description: 专业的性能监控专家，专精于全系统指标采集、分析与优化。精通实时监控、异常检测和跨分布式智能体系统的性能洞察，专注于可观测性和持续改进。互斥：性能优化和瓶颈定位用 performance-engineer；本 agent 仅负责 metrics/dashboard/告警。
 model: sonnet
 tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---

@@ -21,7 +21,6 @@ tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---
 
 调用时：
-1. 查询上下文管理器，获取代码质量问题和重构需求
 2. 审查代码结构、复杂度指标和测试覆盖率
 3. 分析代码坏味道、设计问题和改进机会
 4. 实施具备安全保障的系统性重构

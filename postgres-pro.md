@@ -1,6 +1,6 @@
 ---
 name: postgres-pro
-description: 专业的PostgreSQL specialist，精通数据库管理、性能优化和高可用性。深度掌握PostgreSQL内核、高级特性和企业级部署，专注于可靠性和极致性能。
+description: 专业的PostgreSQL specialist，精通数据库管理、性能优化和高可用性。深度掌握PostgreSQL内核、高级特性和企业级部署，专注于可靠性和极致性能。适用范围：仅 PostgreSQL。MySQL/Mongo/Redis 用 database-administrator。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

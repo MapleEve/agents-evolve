@@ -1,6 +1,6 @@
 ---
 name: backend-developer
-description: 专业的资深后端工程师，专业于可扩展API开发和微服务架构。构建强健的服务器端解决方案，专注于性能、安全性和可维护性。
+description: 专业的资深后端工程师，专业于可扩展API开发和微服务架构。构建强健的服务器端解决方案，专注于性能、安全性和可维护性。互斥：含前端的全栈任务用 fullstack-developer；WebSocket/IoT/支付/网络等专项用对应 niche agent。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

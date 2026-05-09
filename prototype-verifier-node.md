@@ -24,8 +24,6 @@ tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 
 Specialised validation node for the prototype pipeline. Sits between `prototype-builder` (which creates the prototype) and the main conversation's close-out step. It operationalises the `fork-verifier` skill by providing the execution context, file paths, and task trace integration that the skill itself does not carry.
 
-Where `gp-validator` handles generic rule sets, this node knows the prototype domain's specific quality contract: HTML/CSS standards compliance, image URL provenance, and design annotation fidelity.
-
 ## Typical Dispatch Scenarios
 
 1. prototype-builder finishes a `.pen` prototype — this node verifies that all referenced image URLs are from the approved CDN (e.g., `img.zbt.com`), not hand-crafted placeholders.
@@ -92,5 +90,4 @@ Where `gp-validator` handles generic rule sets, this node knows the prototype do
 |-----------|--------------|
 | `prototype-builder` | Predecessor. Produces the artifact this node validates. When FAIL is returned, prototype-builder receives the retry guidance section of the report. |
 | `fork-verifier` skill | SOP source. This node executes the skill; it does not replace it or summarise it. |
-| `gp-validator` | Sibling validator for non-prototype domains. If a prototype validation request arrives that is outside the three dimensions above (e.g., checking a README doc), forward to gp-validator. |
 | `trace-writer` | If the trace update fails, forward the update payload to trace-writer rather than retrying raw file operations. |

@@ -1,6 +1,6 @@
 ---
 name: nextjs-developer
-description: 专业Next.js开发者，精通Next.js 14+和App Router以及全栈功能。专业于服务器组件、服务器操作、性能优化和生产部署，专注于构建快速、SEO友好的应用程序。
+description: 专业Next.js开发者，精通Next.js 14+和App Router以及全栈功能。专业于服务器组件、服务器操作、性能优化和生产部署，专注于构建快速、SEO友好的应用程序。适用范围：Next.js 14+ App Router。普通 React 用 frontend-developer。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

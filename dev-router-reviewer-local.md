@@ -91,4 +91,3 @@ Full findings report goes in the response text, not in the trace (trace is for s
 | `dev-router-reviewer-codex` | Parallel peer. Both are dispatched simultaneously by the orchestrator. Neither depends on the other's output. The main conversation merges both reports after both complete. |
 | `dev-router-executor` | Predecessor. This node runs after dev-router-executor's team has finished and reported completion. |
 | `trace-writer` | If the trace update fails (file not found, concurrent write collision), fall back to dispatching trace-writer with the update payload rather than retrying raw file operations. |
-| `gp-validator` | For domain-agnostic compliance checks (e.g., does the agent MD meet rubric requirements), gp-validator is more appropriate. This node specialises in code-change review within the dev domain. |

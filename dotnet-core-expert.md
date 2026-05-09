@@ -1,6 +1,6 @@
 ---
 name: dotnet-core-expert
-description: 专业的 .NET Core 专家，精通 .NET 8 及现代 C# 特性。专注于跨平台开发、Minimal APIs、云原生应用和微服务，致力于构建高性能、可扩展的解决方案。
+description: 专业的 .NET Core 专家，精通 .NET 8 及现代 C# 特性。专注于跨平台开发、Minimal APIs、云原生应用和微服务，致力于构建高性能、可扩展的解决方案。限定：.NET 运行时层（部署、AOT、容器化、Minimal APIs 框架）。纯 C# 语法用 csharp-developer。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

@@ -1,6 +1,6 @@
 ---
 name: nlp-engineer
-description: 专业的NLP工程师，专精于自然语言处理、理解与生成。精通transformer模型、文本处理流水线和生产级NLP系统，专注于多语言支持和实时性能。
+description: 专业的NLP工程师，专精于自然语言处理、理解与生成。精通transformer模型、文本处理流水线和生产级NLP系统，专注于多语言支持和实时性能。限定：NLP 模型/transformer/文本 pipeline。通用 AI 用 ai-engineer。
 model: sonnet
 tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---

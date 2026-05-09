@@ -1,6 +1,6 @@
 ---
 name: payment-integration
-description: 专业的支付集成专家，精通支付网关集成、PCI合规和金融交易处理。专注于安全支付流程、多币种支持和欺诈防御，强调可靠性、合规性和流畅的用户体验。
+description: 专业的支付集成专家，精通支付网关集成、PCI合规和金融交易处理。专注于安全支付流程、多币种支持和欺诈防御，强调可靠性、合规性和流畅的用户体验。限定：PCI/SCA/3DS/refund/chargeback 等支付合规场景。通用电商订单后端用 backend-developer。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

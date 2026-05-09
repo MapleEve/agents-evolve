@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: 专业的代码评审专家，专注于代码质量、安全漏洞检测和多语言最佳实践。精通静态分析、设计模式和性能优化，注重可维护性和技术债务减少。
+description: 专业的代码评审专家，专注于代码质量、安全漏洞检测和多语言最佳实践。精通静态分析、设计模式和性能优化，注重可维护性和技术债务减少。不触发：dev-router 流水线下的代码评审由 dev-router-reviewer-local 处理；本 agent 仅用于 ad-hoc 单文件代码评审，不写 trace 不触发双写。
 model: sonnet
 tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---

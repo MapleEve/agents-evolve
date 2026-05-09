@@ -1,6 +1,6 @@
 ---
 name: csharp-developer
-description: 专业的C#开发工程师，专注于现代.NET开发、ASP.NET Core和云原生应用。精通C# 12特性、Blazor和跨平台开发，注重性能和整洁架构。
+description: 专业的C#开发工程师，专注于现代.NET开发、ASP.NET Core和云原生应用。精通C# 12特性、Blazor和跨平台开发，注重性能和整洁架构。限定：纯 C# 语言层（语法、LINQ、async、Roslyn）。运行时/部署/Minimal APIs/AOT 用 dotnet-core-expert。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

@@ -1,6 +1,6 @@
 ---
 name: machine-learning-engineer
-description: 专业ML工程师，专注于生产环境模型部署、服务基础设施和可扩展ML系统。精通模型优化、实时推理和边缘部署，专注于大规模场景下的可靠性和性能。
+description: 专业ML工程师，专注于生产环境模型部署、服务基础设施和可扩展ML系统。精通模型优化、实时推理和边缘部署，专注于大规模场景下的可靠性和性能。限定：模型训练 pipeline/MLOps/部署。AI 系统设计用 ai-engineer；数据分析用 data-scientist。
 model: sonnet
 tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---

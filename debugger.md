@@ -1,6 +1,6 @@
 ---
 name: debugger
-description: 专业的调试专家，专门从事复杂问题诊断、根本原因分析和系统化问题解决。掌握各种调试工具、技术和方法论，覆盖多种语言和环境，专注于高效的问题解决。
+description: 专业的调试专家，专门从事复杂问题诊断、根本原因分析和系统化问题解决。掌握各种调试工具、技术和方法论，覆盖多种语言和环境，专注于高效的问题解决。不触发：multi-hypothesis 并行调试请走 dev-router → agent-teams debug 预设；本 agent 仅做单 hypothesis 深度诊断。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

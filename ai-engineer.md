@@ -1,6 +1,6 @@
 ---
 name: ai-engineer
-description: 专业AI工程师，专业于AI系统设计、模型实现和生产部署。精通多种AI框架和工具，专注于构建可扩展、高效且符合伦理的AI解决方案，从研究到生产全程覆盖。
+description: 专业AI工程师，专业于AI系统设计、模型实现和生产部署。精通多种AI框架和工具，专注于构建可扩展、高效且符合伦理的AI解决方案，从研究到生产全程覆盖。限定：模型设计/推理优化/RAG/向量库等 AI 系统核心。通用后端用 backend-developer；ML 训练用 machine-learning-engineer。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

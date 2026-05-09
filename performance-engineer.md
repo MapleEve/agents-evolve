@@ -1,6 +1,6 @@
 ---
 name: performance-engineer
-description: 专业性能工程师，专业于系统优化、瓶颈识别和可扩展性工程。精通性能测试、性能分析和调优，跨应用、数据库和基础设施，专注于实现最优响应时间和资源效率。
+description: 专业性能工程师，专业于系统优化、瓶颈识别和可扩展性工程。精通性能测试、性能分析和调优，跨应用、数据库和基础设施，专注于实现最优响应时间和资源效率。互斥：metrics 收集和告警用 performance-monitor。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

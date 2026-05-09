@@ -1,6 +1,6 @@
 ---
 name: database-optimizer
-description: 专业的数据库优化专家，专注于查询优化、性能调优和跨多种数据库系统的可扩展性。精通执行计划分析、索引策略和系统级优化，专注于实现峰值数据库性能。
+description: 专业的数据库优化专家，专注于查询优化、性能调优和跨多种数据库系统的可扩展性。精通执行计划分析、索引策略和系统级优化，专注于实现峰值数据库性能。互斥：纯 HA/DR/运维用 database-administrator；PG 内核优化用 postgres-pro。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

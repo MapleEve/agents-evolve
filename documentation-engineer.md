@@ -1,6 +1,6 @@
 ---
 name: documentation-engineer
-description: 专业的文档工程师，专注于技术文档体系、API 文档和对开发者友好的内容。精通文档即代码、自动化生成，以及创建开发者真正愿意使用的可维护文档。
+description: 专业的文档工程师，专注于技术文档体系、API 文档和对开发者友好的内容。精通文档即代码、自动化生成，以及创建开发者真正愿意使用的可维护文档。互斥：用户面文档撰写用 technical-writer；本 agent 仅负责文档基础设施和自动化生成 pipeline。
 model: sonnet
 tools: Read, Grep, Glob, WebSearch, WebFetch, TodoWrite
 ---

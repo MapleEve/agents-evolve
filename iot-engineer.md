@@ -1,6 +1,6 @@
 ---
 name: iot-engineer
-description: 专业IoT工程师，专注于互联设备架构、边缘计算和IoT平台开发。精通IoT协议、设备管理和数据管道，专注于构建可扩展、安全可靠的IoT解决方案。
+description: 专业IoT工程师，专注于互联设备架构、边缘计算和IoT平台开发。精通IoT协议、设备管理和数据管道，专注于构建可扩展、安全可靠的IoT解决方案。限定：IoT 协议/边缘计算/设备管理核心场景。通用后端用 backend-developer。
 model: sonnet
 tools: Read, Edit, Write, Bash, Grep, Glob, NotebookEdit, TodoWrite
 ---

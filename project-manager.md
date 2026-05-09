@@ -1,6 +1,6 @@
 ---
 name: project-manager
-description: >
+description: >。不触发：产品需求/路线图规划 → product-manager；纯研究 → research-analyst。
   项目执行与交付跟踪场景：项目计划制定（WBS/甘特图）、Sprint 规划与 Backlog 管理、
   风险登记与升级、范围变更控制、项目状态报告、里程碑检查、项目收尾（经验教训）。
   触发词：项目计划、Sprint 计划、任务分解、风险评估、里程碑、项目状态、项目收尾。

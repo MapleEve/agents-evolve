@@ -113,4 +113,3 @@ If `TeamCreate` errors or the agent-teams plugin is missing:
 | `dev-router-reviewer-local` | Close-out peer. After the agent-teams work completes, main-router dispatches the reviewer pair. This node does not trigger them. |
 | `dev-router-reviewer-codex` | Close-out peer — same as above. |
 | `trace-writer` | Alternative for trace writes if the write logic becomes complex. For standard dispatch-chain appends, this node handles it directly. |
-| `gp-executor` | If the task is a trivial single-file change that does not justify a full team, this node may hand off to gp-executor instead of spawning a team — but only for changes that clearly fall below the preset threshold. |
